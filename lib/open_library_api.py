@@ -1,3 +1,4 @@
+
 import requests
 import json
 
@@ -45,6 +46,7 @@ class Search:
         return response_formatted
 
 
+# Uncomment the lines below to test each method
 # results = Search().get_search_results()
 # print(results)
 
